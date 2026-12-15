@@ -2,11 +2,13 @@
 
 Detector de presencia y movimiento por perturbación de señal Wi-Fi (**Channel State Information - CSI**) ejecutándose directamente en un **ESP32-C3**, con panel web en tiempo real y alertas por Telegram.
 
+![CYBER_CSI RADAR // v2.0](assets/dashboard-cyberpunk.jpg)
+
 ## Características
 - **Captura Wi-Fi CSI nativa (`esp_wifi_set_csi`)**: procesa hasta 64 subportadoras I/Q (LLTF/HT-LTF) con normalización por norma L2 para compensar variaciones del AGC.
 - **Sonda ICMP automática**: envía pings ligeros al gateway cada 40 ms para sostener un flujo constante (~25+ paquetes CSI/s) sin necesidad de un segundo nodo.
 - **Dashboard Web embebido (puerto 80)**:
-  - Estado en vivo (`CALIBRANDO...`, `AMBIENTE QUIETO`, `MOVIMIENTO DETECTADO`).
+  - Estado en vivo (`CALIBRANDO_RF...`, `ZONA DESPEJADA`, `INTRUSIÓN // MOVIMIENTO`).
   - Gráfica temporal de perturbación CSI con umbral configurable en tiempo real.
   - Espectro en vivo de amplitud por subportadora, `RSSI` y tasa de paquetes CSI/s.
   - Botón de recalibrado de línea base y control de alertas Telegram.

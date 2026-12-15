@@ -1,4 +1,4 @@
-# ESP32-C3 Wi-Fi CSI Radar
+# ESP32-c3-Movement-Detector
 
 Detector de presencia y movimiento por perturbación de señal Wi-Fi (**Channel State Information - CSI**) ejecutándose directamente en un **ESP32-C3**, con panel web en tiempo real y alertas por Telegram.
 

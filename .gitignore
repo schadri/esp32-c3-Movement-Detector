@@ -1,0 +1,10 @@
+# Credenciales privadas (copiar desde secrets.example.h)
+secrets.h
+
+# Archivos de compilacion y binarios
+build/
+*.bin
+*.elf
+*.map
+*.partitions.*
+.DS_Store

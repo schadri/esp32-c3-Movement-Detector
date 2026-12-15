@@ -27,6 +27,11 @@ Detector de presencia y movimiento por perturbación de señal Wi-Fi (**Channel 
 ### Nota sobre placas ESP32-C3 compactas
 El código configura `WiFi.setTxPower(WIFI_POWER_8_5dBm)` para evitar saturación de RF en placas compactas con antena integrada pequeña. Si tu placa tiene antena externa o mayor distancia al router, puedes ajustar este valor en `setup()`.
 
+## Estructura del proyecto
+- `esp32c3_csi_radar.ino` — Lógica Wi-Fi, captura/procesamiento CSI, endpoints HTTP y alertas Telegram.
+- `web_ui.h` — Interfaz web Cyberpunk HUD (`INDEX_HTML` en `PROGMEM`).
+- `secrets.example.h` — Plantilla de credenciales (copiar a `secrets.h`).
+
 ## Endpoints HTTP
 - `GET /` — Panel web en tiempo real.
 - `GET /api/csi` — Estado actual en JSON (`score`, `threshold`, `motion`, `calibrating`, `rssi`, `pps`, `tg_enabled`, `tg_status`, `amps`).
